@@ -1,76 +1,72 @@
 <h1 align="center">Mejdi Haddad</h1>
-<h3 align="center">AI Engineer</h3>
-<p align="center">RAG & LLM Agents | Data Science & ML | FastAPI & React</p>
+<h3 align="center">AI Engineer | LLM agents, RAG and evaluation</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/mejdihaddad"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:mejdihaddadpro@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://mejdihaddad.engineer"><img src="https://img.shields.io/badge/Portfolio-004080?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://mejdihaddad.cv"><img src="https://img.shields.io/badge/Portfolio-mejdihaddad.cv-004080" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/mejdihaddad"><img src="https://img.shields.io/badge/LinkedIn-mejdihaddad-004080" alt="LinkedIn"></a>
+  <a href="mailto:mejdihaddadpro@gmail.com"><img src="https://img.shields.io/badge/Email-mejdihaddadpro%40gmail.com-004080" alt="Email"></a>
 </p>
 
-## About me
+I build AI assistants that answer from real data and cite their sources. I work across retrieval, agent logic, evaluation, FastAPI backends and React interfaces.
 
-Computer engineering graduate (ESPRIM, 2024, data science option) and freelance AI Engineer since August 2025.
-
-- **AI:** I build LLM applications end to end: agentic workflows with **LangGraph**, hybrid retrieval over **Qdrant** and **FAISS**, embedding-based intent matching, and evaluation sets (**LangSmith**, **RAGAS**) that catch regressions.
-- **Data science:** foundation in **scikit-learn**, **TensorFlow** and **MLflow**, with leakage-aware validation.
-- **Backend & web:** I serve AI features through **FastAPI** (REST and WebSockets) with PostgreSQL or MongoDB, and build **React** interfaces when a feature needs one.
-
-## Tech stack
-
-**AI & LLM Engineering**<br>
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat&logo=meta&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-333333?style=flat)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat)
-![RAGAS](https://img.shields.io/badge/RAGAS-333333?style=flat)
-
-**Data Science & ML**<br>
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-
-**Backend & Web**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-
-**Data & Infrastructure**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+**Now:** Freelance AI Engineer at FullMetrix, a multi-tenant analytics platform. I built its AI assistant: a LangGraph agent that routes each question to SQL or document retrieval and answers with citations. I check answer quality with an evaluation harness based on representative merchant questions, and trace runs in LangSmith.
 
 ## Featured projects
 
-**[AI Engineering Lab](https://github.com/mejdihaddad/ai-engineering-lab)**<br>
-Agentic RAG assistant: LangGraph tool routing over Gemini, hybrid Qdrant retrieval (dense + sparse with reciprocal-rank fusion), MCP integrations, streamed responses, PostgreSQL checkpoints, RAGAS evaluation and LangSmith tracing.<br>
-`FastAPI` `LangGraph` `Gemini` `Qdrant` `PostgreSQL` `React`
+### [AI Engineering Lab](https://github.com/mejdihaddad/ai-engineering-lab): agentic RAG assistant
 
-**[ResolveIQ](https://github.com/mejdihaddad/ResolveIQ)**<br>
-Triage prototype for NYC 311 heat and hot-water cases: a slow-resolution risk model validated on a chronological split with leakage masked (ROC-AUC 0.614 on one cohort), plus similar-case retrieval.<br>
-`scikit-learn` `FastAPI` `LangGraph` `Qdrant` `Docker`
+Answers questions about a video game catalog using only retrieved items and player reviews.
 
-**Conversational AI Platform**<br>
-Final-year project: a dialogue builder for intents, patterns and responses, and a chatbot that matches messages with Sentence Transformer embeddings and falls back to Gemma 2 2B via Ollama. Includes PDF question answering, speech features, feedback and analytics.<br>
+```mermaid
+flowchart LR
+    Q["Question"] --> G{"Intent gate"}
+    G -->|"off topic"| N["Reply without retrieval"]
+    G -->|"on topic"| A["LangGraph agent"]
+    A <--> S["Catalog search<br/>dense + BM25, fused with RRF"]
+    A <--> R["Review search<br/>only for items already found"]
+    A --> C["Answer with cited items"]
+```
+
+- Hybrid search in Qdrant: Gemini embeddings and BM25, merged with reciprocal-rank fusion
+- Conversation state saved in PostgreSQL, so it survives a page reload
+- Retrieval evaluated with RAGAS, runs traced in LangSmith
+
+`LangGraph` `Gemini` `MCP` `Qdrant` `FastAPI` `PostgreSQL` `React` `Docker`
+
+### [ResolveIQ](https://github.com/mejdihaddad/ResolveIQ): delay-risk triage for NYC 311 cases
+
+Predicts which heat and hot-water complaints are likely to be resolved slowly.
+
+- Logistic Regression risk model built on 235k+ public records
+- Tested on a chronological split with leakage masked, so it is judged on cases newer than its training data
+- Similar past cases retrieved with Gemini embeddings in Qdrant
+
+`scikit-learn` `LangGraph` `FastAPI` `Qdrant` `React` `Docker`
+
+### Conversational AI Platform: final-year project at VERMEG
+
+- Matches messages to intents with Sentence Transformer embeddings, with a local Gemma 2 2B model as fallback
+- Includes PDF question answering, speech features and replies streamed over WebSockets
+
 `FastAPI` `MongoDB` `LangChain` `FAISS` `Ollama` `React`
 
-**More:** [GenAI Code Reviewer](https://github.com/mejdihaddad/GenAI-App-AI-Code-Reviewer) (Gemini) · [Assistive App for Visually Impaired Users](https://github.com/mejdihaddad/AI-Powered-Solution-for-Assisting-Visually-Impaired-Individuals) (OCR, scene description, text-to-speech) · [MERN Inventory Management](https://github.com/mejdihaddad/MERN-GESTION-DE-STOCK) (React frontend) · [all repositories](https://github.com/mejdihaddad?tab=repositories)
+**More:** [GenAI Code Reviewer](https://github.com/mejdihaddad/GenAI-App-AI-Code-Reviewer) · [Assistive App for Visually Impaired Users](https://github.com/mejdihaddad/AI-Powered-Solution-for-Assisting-Visually-Impaired-Individuals)
 
-## Certifications
+## Skills
 
-- **LLM Agents MOOC**, UC Berkeley (2024)
-- **365 Data Science**: Build Chat Applications with OpenAI and LangChain (2024); Deep Learning with TensorFlow 2 (2023)
+| Area | Tools |
+|---|---|
+| LLMs and agents | LangGraph, LangChain, MCP, Gemini API, OpenAI API, Ollama |
+| Retrieval | Qdrant, FAISS, hybrid search, Sentence Transformers |
+| Evaluation | RAGAS, LangSmith |
+| Data science | scikit-learn, TensorFlow, pandas, NumPy, OpenCV, MLflow |
+| Backend and web | Python, FastAPI, Flask, Spring Boot, React, Streamlit |
+| Data and infrastructure | PostgreSQL, MongoDB, Docker, Git |
 
-<p align="center">Open to AI Engineer / Applied AI roles. Reach me at <a href="mailto:mejdihaddadpro@gmail.com">mejdihaddadpro@gmail.com</a>.</p>
+## Education and certifications
+
+- Engineering degree in Computer Engineering, Data Science option, ESPRIM (2024)
+- LLM Agents MOOC, UC Berkeley (2024)
+- 365 Data Science: Build Chat Applications with OpenAI and LangChain (2024), Deep Learning with TensorFlow 2 (2023)
+
+Based in Monastir, Tunisia (UTC+1). Open to AI Engineer and Applied AI roles, remote or freelance: mejdihaddadpro@gmail.com
